@@ -7,6 +7,7 @@ import { ArrowDown, Mail } from "lucide-react";
 import { FiLinkedin } from "react-icons/fi";
 import { RiGithubLine } from "react-icons/ri";
 import { useTranslation } from "react-i18next";
+import Link from "next/link";
 
 export function Hero() {
     const containerRef = useRef<HTMLDivElement>(null);
@@ -82,7 +83,7 @@ export function Hero() {
 
                 <p
                     ref={subtitleRef}
-                    className="text-xl md:text-2xl mx-auto mb-10 text-secondary-foreground/50"
+                    className="max-w-2xl text-xl md:text-2xl mx-auto mb-10 text-secondary-foreground/50"
                 >
                     {t("hero.desc")}
                 </p>
@@ -91,16 +92,16 @@ export function Hero() {
                     ref={buttonsRef}
                     className="flex flex-row gap-4 justify-center items-center mb-12"
                 >
-                    <a href="#projects" className="btn-default">
+                    <Link href="#projects" className="btn-default">
                         {t("hero.viewWork")}
-                    </a>
-                    <a href="#contact" className="btn-outline">
+                    </Link>
+                    <Link href="#contact" className="btn-outline">
                         {t("hero.getInTouch")}
-                    </a>
+                    </Link>
                 </div>
 
                 <div ref={socialsRef} className="flex justify-center gap-6">
-                    <a
+                    <Link
                         href="https://github.com/psan3333"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -110,8 +111,8 @@ export function Hero() {
                             size={22}
                             className="scale-110 group-hover:scale-120"
                         />
-                    </a>
-                    <a
+                    </Link>
+                    <Link
                         href="https://www.linkedin.com/in/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9-%D1%86%D0%B0%D1%80%D0%B5%D0%B2-138787390/"
                         target="_blank"
                         rel="noopener noreferrer"
@@ -121,8 +122,8 @@ export function Hero() {
                             size={22}
                             className="group-hover:scale-110 group-hover:text-surface-4"
                         />
-                    </a>
-                    <a
+                    </Link>
+                    <Link
                         href="mailto:tsarev.alexey.work@gmail.com"
                         className="icon-contrast group"
                     >
@@ -130,16 +131,16 @@ export function Hero() {
                             size={22}
                             className="group-hover:scale-110 group-hover:text-blue-400"
                         />
-                    </a>
+                    </Link>
                 </div>
             </div>
 
-            <a
+            <Link
                 href="#about"
                 className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce"
             >
                 <ArrowDown size={28} className="text-gray-400" />
-            </a>
+            </Link>
         </section>
     );
 }

@@ -33,6 +33,7 @@ export function About() {
         { scope: cardsRef },
     );
 
+    // TODO: separate animations into different file
     const onMouseEnter = contextSafe!(
         (event: React.PointerEvent<HTMLDivElement>) => {
             gsap.to(event.currentTarget, {
@@ -56,7 +57,7 @@ export function About() {
         <section id="about" className="py-24 bg-background">
             <div className="mx-auto px-8 sm:px-16 lg:px-24">
                 <div className="text-center mb-16">
-                    <h2>
+                    <h2 className="font-bold">
                         {t("aboutMe.about")}{" "}
                         <span className="text-surface-3">
                             {t("aboutMe.me")}
@@ -84,10 +85,10 @@ export function About() {
                                     className="themed-text group-hover:text-foreground transition-colors duration-300"
                                 />
                             </div>
-                            <h4 className="text-accent-foreground mb-3">
+                            <h4 className="text-accent-foreground mb-3 font-medium">
                                 {t(`aboutMe.${index}.title`)}
                             </h4>
-                            <p className="text-[18px] lg:text-[22px] text-accent-foreground/70 leading-relaxed">
+                            <p className="text-[16px] lg:text-[20px] text-accent-foreground/70 leading-relaxed">
                                 {t(`aboutMe.${index}.text`)}
                             </p>
                         </div>

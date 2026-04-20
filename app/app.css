@@ -110,31 +110,31 @@
     }
 
     h1 {
-        @apply text-6xl lg:text-8xl font-bold text-secondary-foreground;
+        @apply text-6xl lg:text-8xl text-secondary-foreground;
     }
 
     h2 {
-        @apply text-5xl lg:text-7xl font-bold text-secondary-foreground;
+        @apply text-5xl lg:text-7xl text-secondary-foreground;
     }
 
     h3 {
-        @apply text-4xl lg:text-6xl font-bold text-secondary-foreground;
+        @apply text-4xl lg:text-6xl text-secondary-foreground;
     }
 
     h4 {
-        @apply text-3xl lg:text-5xl font-bold text-secondary-foreground;
+        @apply text-3xl lg:text-5xl text-secondary-foreground;
     }
 
     h5 {
-        @apply text-2xl lg:text-4xl font-bold text-secondary-foreground;
+        @apply text-2xl lg:text-4xl text-secondary-foreground;
     }
 
     h6 {
-        @apply text-xl lg:text-3xl font-bold text-secondary-foreground;
+        @apply text-xl lg:text-3xl text-secondary-foreground;
     }
 
     p {
-        @apply text-foreground max-w-2xl leading-relaxed;
+        @apply text-foreground leading-relaxed;
     }
 }
 

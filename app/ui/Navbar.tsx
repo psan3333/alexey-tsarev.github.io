@@ -78,7 +78,7 @@ export function Navbar() {
                             className="icon-contrast"
                             onClick={() => toggleTheme()}
                         >
-                            Theme
+                            {t("nav.theme")}
                         </button>
                         <LanguageSwitcher />
                     </div>

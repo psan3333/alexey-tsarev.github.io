@@ -21,14 +21,15 @@ i18n
                         techStack: "Tech Stack",
                         projects: "Projects",
                         experience: "Experience",
-                        contact: "Contacts"
+                        contact: "Contacts",
+                        theme: "Theme",
                     },
                     hero: {
                         hello: "Hello, I'm",
                         me: "Tsarev Alexey",
                         fullstack: "Fullstack",
                         dev: "Developer",
-                        desc: "Building scalable web applications with modern technologies. Passionate about creating exceptional user experiences.",
+                        desc: "Building scalable web applications with modern technologies ensuring code and production quality.",
                         viewWork: "View My Work",
                         getInTouch: "Get In Touch"
                     },
@@ -38,25 +39,25 @@ i18n
                         title: "Get to know more about me and what I do",
                         "0": {
                             title: "My hobby",
-                            text: "I'm very passionate about modern web tech and developing mobile applications. I enjoy building and creating beautiful and simple solution for specific problems, it just makes me happy"
+                            text: "In free time I learn how to use Go libraries and how to use cybersecurity tools. To stay healthy do sports and go for a walk a lot. Chess enjoyer!"
                         },
                         "1": {
                             title: "Dev",
-                            text: "Specialized in React and Typescript, mostly use Vite as go to for development, also like using PostgreSQL or MongoDB as data storage for fullstack app. Also, I know Go..."
+                            text: "Specialized in React and Typescript, mostly use Vite as go to for development, also enjoy using PostgreSQL or MongoDB as data storage for fullstack app. Also, I know how to create GraphQL, REST and gRPC APIs with Go (full tech stack below)."
                         },
                         "2": {
                             title: "Problem Solving",
-                            text: "Strongly believe that there is no unsolvable problems. I can approach any problem and in the process of solving problems I can quickly learn and use required tech."
+                            text: "Any problem can be solved given enough time. When I see that I don't know something I just go and learn new stuff as quick as possible, then use it."
                         },
                         "3": {
                             title: "Innovation",
-                            text: "Right now actively use OpenCode as a tool to create lots of boilerplate code, also use GhatGPT and Qwen to learn new things, mostly things in development. Also new to NotebookLM."
+                            text: "Actively use OpenCode to create boilerplate code, use DeepSeek to learn new things, enjoy tracking tech on Habr and vc.ru news - there're a lot of interesting repos on GitHub."
                         }
                     },
                     techStack: {
                         tech: "Tech",
                         stack: "Stack",
-                        caption: "Technologies I work with to build amazing applications"
+                        caption: "Technologies I work with to build scalable applications"
                     },
                     projects: {
                         featured: "Featured",
@@ -64,10 +65,10 @@ i18n
                         label: "Here are some of the projects I've worked on",
                         github: "View Projects on GitHub",
                         projList: {
-                            FLAT: "Automated platform for real estate renting with remote interactions and payment + document creation and signing.",
+                            FLAT: "Automated platform for real estate rental with support in remote deal processing.",
                             Schedule: "A mobile app which has analytics board with tasks management, charts and tools to work with AI - user can use AI API to analyze his behavioural data.",
+                            AntiBS: "Chromium extension designed to track user activity and block requested websites.",
                             "Collab Bot": "A Telegram bot which is designed to create space for people to exchange ideas and advertize personal services.",
-                            "Secret Project": "A fullstack application designed to scale around the globe. Uses Yandex Maps and also Go for backend."
                         }
                     },
                     experience: {
@@ -78,7 +79,7 @@ i18n
                             "0": {
                                 title: "Diplom Practice",
                                 company: "Novosibirsk State University",
-                                desc: "I created Deep Reinforcment Learning algorithm which controls robotic manipulator to sort out different kind of trash.",
+                                desc: "I've created Deep Reinforcment Learning algorithm which controls robotic manipulator to sort out different kind of litter.",
                                 location: "Novosibirsk, Russia"
                             },
                             "1": {
@@ -92,7 +93,7 @@ i18n
                     contactMe: {
                         getIn: "Get In",
                         touch: "Touch",
-                        label: "Have a project in mind or want to collaborate? Feel free to reach out!"
+                        label: "Have a project in mind, job offer or want to collaborate? Feel free to reach out!"
                     },
                     footer: {
                         made: "Made",
@@ -100,10 +101,10 @@ i18n
                         and: "and"
                     },
                     qa: {
-                        label: "Some answers I can provide on potential questions",
+                        label: "Some answers potential questions I can provide right now",
                         "0": {
                             title: "Desirable pay",
-                            answer: "While I'm in the internship - pay from 70 000 roubles seems fair, after that - from 120 000 roubles with the ability of growth depending on my work performance."
+                            answer: "While I'm in the internship - pay from 60 000 roubles seems fair, after that - from 120 000 roubles with the ability of growth depending on my work performance. My target is 300 000 roubles per month - feels possible."
                         },
                         "1": {
                             title: "What's your level of education?",
@@ -170,7 +171,8 @@ The list can be very big considering only sales skills required to make money bu
                         techStack: "Стек",
                         projects: "Проекты",
                         experience: "Опыт",
-                        contact: "Контакты"
+                        contact: "Контакты",
+                        theme: "Тема",
                     },
                     hero: {
                         hello: "Привет, я",
@@ -187,7 +189,7 @@ The list can be very big considering only sales skills required to make money bu
                         title: "Кратко обо мне и чем я занимаюсь в свободное время",
                         "0": {
                             title: "Хобби",
-                            text: "Серьезно увлечен технологиями Интернета, люблю создавать приложения на телефон и браузер. В свободное время создаю приложения для личного и общего удобства пользователей (в секции 'Проекты' есть примеры)"
+                            text: "Изучаю библиотеки Go и инструменты пентеста (заинтересовала тема). Чтобы оставаться здоровым, занимаюсь споротом и часто выхожу из дома на прогулку по улице. Еще нравятся шахматы)"
                         },
                         "1": {
                             title: "Разработка",
@@ -199,7 +201,7 @@ The list can be very big considering only sales skills required to make money bu
                         },
                         "3": {
                             title: "Инновации",
-                            text: "Сейчас использую OpenCode для генерации шаблонного кода, часто использую ChatGPT или Qwen для обучения, также недавно нашел NotebookLM - теперь удобно читать книги. Каждый день интересуют новыми технологиями, читаю vc.ru"
+                            text: "Использую OpenCode для генерации шаблонного кода и часто использую DeepSeek для обучения. Каждый день интересуют новыми технологиями, читаю vc.ru и Habr - часто попадаются интересные проекты на GitHub."
                         }
                     },
                     techStack: {
@@ -215,8 +217,8 @@ The list can be very big considering only sales skills required to make money bu
                         projList: {
                             FLAT: "Агрегатор недвижимости для сделок на расстоянии - оплата, заполнение и подписание документов электронно.",
                             Schedule: "Мобильное приложение для анализа выполнения своих задач при помощи графиков и диаграм. Также есть поддержка аналитики от ИИ.",
-                            "Collab Bot": "Telegram бот для нетворкинга и обмена навыками. Сделан для того, чтобы предпринимателю легче было найти необходимую экспертизу.",
-                            "Secret Project": "Фуллстек приложение на Typescript + Next.js и Go для бэкенд части. Также использует Яндекс.Карты."
+                            AntiBS: "Chromium расширение для отслеживания своей активности в Интернете, которое также можно использовать для блокировки вебсайтов.",
+                            "Collab Bot": "Telegram бот для нетворкинга и обмена навыками. Сделан для того, чтобы предпринимателю или специалисту легче было найти необходимую экспертизу.",
                         }
                     },
                     experience: {
@@ -233,7 +235,7 @@ The list can be very big considering only sales skills required to make money bu
                             "1": {
                                 title: "Лаборант",
                                 company: "Институт Теплофизики СО РАН",
-                                desc: "Создавал инструменты для раблоты с лабораторными данными, включаю обработку данных с гидродатчиков и сегментацию + отслеживание движения частиц с датчиков.",
+                                desc: "Создавал инструменты для работы с лабораторными данными, включаю обработку данных с гидродатчиков и обработку видеопотока с сегментацией и отслеживанием частиц с датчика ЛДИС.",
                                 location: "Новосибирск, Россия"
                             }
                         }
@@ -241,7 +243,7 @@ The list can be very big considering only sales skills required to make money bu
                     contactMe: {
                         getIn: "Связаться со",
                         touch: "Мной",
-                        label: "Можете без проблем со мной связаться по ссылкам ниже, если хотите предложить совместное сотрудничество!"
+                        label: "Если хотите предложить сотрудничество - пишите по ссылкам ниже!"
                     },
                     footer: {
                         made: "Сделано",
@@ -252,36 +254,36 @@ The list can be very big considering only sales skills required to make money bu
                         label: "Ответы на потенциальные вопросы, которые могут возникнут заранее",
                         "0": {
                             title: "Желаемый уровень дохода",
-                            answer: "Во время стажировки - от 70 000 рублей вполне адекватный уровень оплаты, дальше - от 120 000 рублей, и дальше рост в зависимости от того, как я выполняю свои задачи."
+                            answer: "Во время стажировки - от 60 000 рублей вполне адекватный уровень оплаты, дальше - от 120 000 рублей с возможностью роста. Сам хочу дорасти до уровня в 300 000 рублей в месяц, что считаю вполне реальным."
                         },
                         "1": {
                             title: "Какой у тебя уровень образования?",
-                            answer: 'Я закончил бакалавриат Новосибирского Государственного Университета - факультет ИИР (Институт Интеллектуальной Робототехники), направление "Мехатроника и робототехника". ЗАкончил учебу в 2025 году, в июне.'
+                            answer: 'Я закончил бакалавриат Новосибирского Государственного Университета - факультет ИИР (Институт Интеллектуальной Робототехники), направление "Мехатроника и робототехника". Закончил учебу в 2025 году, в июне.'
                         },
                         "2": {
-                            title: "Какой у тебя уровень английского?",
-                            answer: 'На данный момент тестирование на навык не проходил, но могу оценить себя на C1 в использовании английского языка: слушание, понимание языка, использование языка на практике (написание текста и кода, в разговорной речи). Могу идеально понимать разговорную речь и могу также отвечать, однако потребуется немного времени, чтобы привыкнуть к речи - на данный момент не использую речь на английском. По необходимости, могу подтвердить знание языка.'
+                            title: "Каким уровнем английского владеешь?",
+                            answer: 'На данный момент тестирование на навык не проходил, но могу оценить себя на B2 в использовании английского языка: слушание, понимание языка, использование языка на практике (написание текста и кода, речь). Могу идеально понимать речь и могу вести диалог (иногда может быть так, что слово не вспоминается нужное, но сейчас редко).'
                         },
                         "3": {
                             title: "Какие рабочие задачи тебя интересуют?",
-                            answer: 'Я готов выполнять любую задачу, которая касается работы fullstack/frontend разработчика касаемо написания нового кода или поддержки старого. Также к таким задачам можно отнести soft-skills (общение с клиентом, работа в команде с разными специалистами, включая не разработчиков - это вообще не проблема). Особо буду рад участвовать в разработке, тестировании, публикации и правке новых или существующих проектов!'
+                            answer: 'Я готов выполнять любую задачу, которая касается работы fullstack/frontend разработчика касаемо написания нового кода или поддержки кода. Также к таким задачам можно отнести soft-skills (общение с клиентом, работа в команде с разными специалистами, включая не разработчиков - это вообще не проблема) - в общем, все, что в обязанностях программиста на работе. Особенно буду рад участвовать в разработке, тестировании, публикации и правке новых или существующих проектов и продуктов!'
                         },
                         "4": {
                             title: "Где на данный момент проживаешь?",
-                            answer: "На данный момент проживаю в Барнауле, так получилось. Смогу работать дистанционно без проблем,  рассматриваю пеезд в Новосибирск"
+                            answer: "На данный момент проживаю в Барнауле, так как после учебы пришлось переехать из Новосибирска. Могу работать дистанционно без проблем (со временем перееду в другой город - планировал назад в Новосибирск на время)."
                         },
                         "5": {
                             title: "Какой грейд разработчика у тебя сейчас?",
-                            answer: "У меня довольно мало опыта коммерческой разработки, тем более по желаемой специальности, поэтому оцениваю себя как Intern или Junior. По своим способностям в разработке мог бы оценить себя выше Junior (Middle, соответственно), но у меня мало опыта коммерческой разработки просто, поэтому так."
+                            answer: "У меня довольно мало опыта коммерческой разработки, тем более по желаемой специальности, поэтому оцениваю себя как Intern или Junior."
                         },
                         "6": {
                             title: "Какие soft-skills у тебя есть?",
                             answer: `
 * Я могу легко сделать презентацию перед любым количеством людей - в том числе незапланированные презентации, если в теме средне разбираюсь (что-то знаю на тему).
-* Я неплохо разобрался и умею исползовать навыки продаж, что позволяет мне понять потребности других людей, разобраться в том, как я/мы можем решить проблему человека/людей/компании подходящим образом.
+* Я неплохо разобрался и умею использовать навыки продаж, что позволяет мне понять потребности других людей, разобраться в том, как я/мы можем решить проблему человека/людей/компании подходящим образом.
 * Могу спокойно помочь разрешить спор, включая споры со мной. Это не сложно, так как я понимаю, что от этого нет никакой пользы - можно просто вместе во всем разобраться на месте.
 * Обладаю высоким уровнем критического мышления - как минимум могу это подтвердить тем, что я пошел к психологу, чтобы разобраться со своими личными проблемами, решил уделить полгода после учебы в НГУ, чтобы подкачать свои навыки как программист, участвовал в двух бизнес-клубах (SMBA и Аномалия), чтобы разобраться как с личными проблемами в характере, так и понять, как люди зарабатывают большие деньги.
-* Если есть необходимость, могу без проблем начать диалог к кем угодно - когда есть смысл в общении с другим человеком, у меня никаких трудностей не возникает (то есть, на работе проблем не будет в общении с коллегами).
+* Если есть необходимость, могу без проблем начать диалог к кем угодно: когда есть смысл в общении с другим человеком, у меня не возникает никаких трудностей в общении (то есть, на работе проблем не будет в общении с коллегами).
 
 Это краткий набор soft-skills - остальные можете посмотреть в резюме hh.ru
                             `
@@ -290,8 +292,8 @@ The list can be very big considering only sales skills required to make money bu
                             title: "Чем занимался в ВУЗе и чем занимаешься сейчас, кроме разработки нейронных сетей?",
                             answer: `
 * Начиная с 3 курса в НГУ, активно занимаюсь спортом - в среднем 3 раза в неделю.
-* На 3 курсе начал участие в 13 сезоне бизнес клубе SMBA - сначала на их курсе, а с 14 сезона стал помогать клубу.
-* На 13 сезоне SMBA создал платформу-агрегатор недвижимости для продвижения недвижимости с перспективой оформления электронных сделок.
+* На 3 курсе начал участие в 13 сезоне бизнес клубе SMBA - сначала на их курсе как ученик (SMBA-XIII - курсы по soft- и hard-skills), а с 14 сезона стал помогать клубу как волонтер.
+* На 13 сезоне SMBA создал платформу-агрегатор недвижимости для продвижения недвижимости с перспективой оформления электронных сделок (FLAT).
 * В 2023 году работал лаборантом (программистом) в Институте Теплофизики СО РАН.
 * Начиная с 3 курса, каждый год помогал в организации посвещения первокурсников на нашем факультете ИИР (Институт Интеллектуальной Робототехники).
 * Летом между 3 и 4 курсом создал Telegram бота для поиска партнера для тренировок (Sportics Bot - сейчас переделываю в Collab Bot).
@@ -300,9 +302,13 @@ The list can be very big considering only sales skills required to make money bu
 * На 4 курсе ходил на психотерапевтическую группу, чтобы улучшить воспроизведение мыслей + решить личные проблемы и пообщаться с другими членами группы.
 * Осенью 2024 года вступил в закрытый бизнес клуб Аномалия (организатор пространства - Михаил Гребенюк), начал изучать курсы по продажам и созданию бизнеса + и неплохо проявил себя как член клуба в некоторых инстанциях (осенью 2024 года - вступил и начал работать над навыками продаж, апрель 2025 - помог организовать бизнес-разборы в Новосибирске, был волонтером).
 * Весной 2025 года создал Telegram бота для нетворкинга внутри бизнес клуба SMBA - SMBA Bot (адаптировал от Sportics Bot - сейчас переделываю в Collab Bot для общего пользования и поиска возможностей сотрудничества).
-* Защитил дипломную работу на отлично - тема "Распознавание, захват и сортировка твердых отходов при помощи алгоритмов компьютерного зрения и алгоритмов глубокого обучения с подкреплением". На текущий момент решил возобновить работу над проектом - стало интересно, что сейчас смогу сделать.
+* Защитил дипломную работу на отлично - тема "Распознавание, захват и сортировка твердых отходов при помощи алгоритмов компьютерного зрения и алгоритмов глубокого обучения с подкреплением". На текущий момент решил возобновить работу над проектом - стало интересно, что сейчас смогу сделать + использую OpenCode.
 * Закрепил навыки продаж и работы в команде, работая риелтором в АН "Этажи" (июль-август 2025 года).
                             `
+                        },
+                        "8": {
+                            title: "Работал ли кем-нибудь, кроме как программистом?",
+                            answer: `Да - попытался стать профессиональным продажником. Осенью 2024 года решил попробовать работу продажником, зная спрос на профессию и ценность навыков, которые получу после работы. Несмотря на хайп навыка, я недооценил, насколько сложно будет стать продажником: я устроился в одну компанию работать, но совсем ненадолго - не смог выдержать; холодные звонки, сложно заработать деньги, оплата только по совершению сделки и много труда - неперспективно было.`
                         }
                     }
                 }

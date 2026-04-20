@@ -63,7 +63,7 @@ const QAElement = ({ index }: { index: number }) => {
                 )}
                 onClick={() => setIsOpen(!isOpen)}
             >
-                <h6>{t(`qa.${index}.title`)}</h6>
+                <h6 className="font-semibold">{t(`qa.${index}.title`)}</h6>
                 <IoMdAdd
                     size={36}
                     className={cn(
@@ -103,7 +103,7 @@ const QA = () => {
 
     return (
         <div className="flex flex-col items-center gap-6 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-            <h3>
+            <h3 className="font-bold">
                 Q<span className="themed-text">A</span>
             </h3>
             <p className="mb-16">{t("qa.label")}</p>

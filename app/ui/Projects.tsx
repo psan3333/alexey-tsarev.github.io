@@ -7,27 +7,32 @@ import { ExternalLink } from "lucide-react";
 import { RiGithubLine } from "react-icons/ri";
 import { useTranslation } from "react-i18next";
 import { TechBadge } from "./TechBadge";
+import Link from "next/link";
 
 const projects = [
     {
         title: "FLAT",
         tags: ["Next.js", "TypeScript", "MongoDB", "Prisma ORM", "Yandex Maps"],
         image: "bg-gradient-to-br from-[#e9ac3b] to-[#e0cb0e]",
+        link: "https://github.com/psan3333/FLAT"
     },
     {
         title: "Schedule",
         tags: ["Expo", "Drizzle ORM", "Expo-SQLite", "Zustand"],
         image: "bg-gradient-to-br from-[#0aad46] to-[#93e76f]",
+        link: "https://github.com/psan3333/Schedule"
     },
     {
         title: "Collab Bot",
         tags: ["Python", "Telegram API", "Mongo DB", "Docker"],
         image: "bg-gradient-to-br from-[#0077FF] to-[#45d5f1]",
+        link: "https://github.com/psan3333/collab_bot"
     },
     {
-        title: "Secret Project",
-        tags: ["Typescript", "Go", "Next.js", "PostgreSQL", "Yandex Maps"],
+        title: "AntiBS",
+        tags: ["Typescript", "React", "Browser API", "Chromium"],
         image: "bg-gradient-to-br from-[#fd54a3] to-[#bd0360]",
+        link: "https://github.com/psan3333/AntiBS"
     },
 ];
 
@@ -58,78 +63,76 @@ export function Projects() {
     );
 
     return (
-        <section id="projects" className="py-24 bg-background">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="text-center mb-16">
-                    <h2 ref={titleRef}>
-                        {t("projects.featured")}{" "}
-                        <span className="themed-text">
-                            {t("projects.projects")}
-                        </span>
-                    </h2>
-                    <p className="mt-4 max-w-2xl mx-auto">
-                        {t("projects.label")}
-                    </p>
-                </div>
+        <section id="projects" className="bg-background max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <div className="text-center mb-16">
+                <h2 ref={titleRef}>
+                    {t("projects.featured")}{" "}
+                    <span className="themed-text">
+                        {t("projects.projects")}
+                    </span>
+                </h2>
+                <p className="mt-4 max-w-2xl mx-auto">
+                    {t("projects.label")}
+                </p>
+            </div>
 
-                <div ref={cardsRef} className="grid md:grid-cols-2 gap-8">
-                    {projects.map((project, index) => (
+            <div ref={cardsRef} className="grid md:grid-cols-2 gap-8">
+                {projects.map((project, index) => (
+                    <div
+                        key={index}
+                        className="flex flex-col bg-secondary rounded-2xl overflow-hidden shadow-muted-foreground shadow-md hover:shadow-lg transition-shadow duration-500 group"
+                    >
                         <div
-                            key={index}
-                            className="flex flex-col bg-secondary rounded-2xl overflow-hidden shadow-muted-foreground shadow-md hover:shadow-lg transition-shadow duration-500 group"
+                            className={`h-56 ${project.image} relative overflow-hidden`}
                         >
-                            <div
-                                className={`h-56 ${project.image} relative overflow-hidden`}
-                            >
-                                <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors duration-300" />
-                                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-4">
-                                    <a
-                                        href="#"
-                                        className="icon-contrast bg-foreground/5 backdrop-blur-md"
-                                    >
-                                        <RiGithubLine size={20} />
-                                    </a>
-                                    <a
-                                        href="#"
-                                        className="icon-contrast bg-foreground/5 backdrop-blur-md"
-                                    >
-                                        <ExternalLink size={20} />
-                                    </a>
-                                </div>
-                            </div>
-
-                            <div className="p-6 flex-1 flex flex-col justify-between items-start">
-                                <h3 className="mb-3 group-hover:themed-text transition-colors duration-300">
-                                    {project.title}
-                                </h3>
-                                <p className="mb-4 leading-relaxed">
-                                    {t(`projects.projList.${project.title}`)}
-                                </p>
-                                <div className="flex flex-wrap gap-2">
-                                    {project.tags.map((tech, techIndex) => (
-                                        <TechBadge
-                                            key={techIndex}
-                                            tech={tech}
-                                        />
-                                    ))}
-                                </div>
+                            <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors duration-300" />
+                            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 gap-4">
+                                <Link
+                                    href={project.link}
+                                    target="_blank"
+                                    className="icon-contrast bg-foreground/5 backdrop-blur-md"
+                                >
+                                    <RiGithubLine size={20} />
+                                </Link>
+                                <Link
+                                    href={project.link}
+                                    target="_blank"
+                                    className="icon-contrast bg-foreground/5 backdrop-blur-md"
+                                >
+                                    <ExternalLink size={20} />
+                                </Link>
                             </div>
                         </div>
-                    ))}
-                </div>
 
-                <div className="text-center mt-12">
-                    <a
-                        href="https://github.com/psan3333"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn-outline flex flex-row gap-6 w-max mx-auto"
-                    >
-                        <RiGithubLine size={20} />
-                        {t("projects.github")}
-                    </a>
-                </div>
+                        <div className="p-6 flex-1 flex flex-col justify-between items-start">
+                            <h3 className="mb-3 group-hover:themed-text transition-colors duration-300">
+                                {project.title}
+                            </h3>
+                            <p className="mb-4 leading-relaxed">
+                                {t(`projects.projList.${project.title}`)}
+                            </p>
+                            <div className="flex flex-wrap gap-2">
+                                {project.tags.map((tech, techIndex) => (
+                                    <TechBadge
+                                        key={techIndex}
+                                        tech={tech}
+                                    />
+                                ))}
+                            </div>
+                        </div>
+                    </div>
+                ))}
             </div>
+
+            <Link
+                href="https://github.com/psan3333"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-center mt-12 btn-outline flex flex-row gap-6 w-max mx-auto"
+            >
+                <RiGithubLine size={20} />
+                {t("projects.github")}
+            </Link>
         </section>
     );
 }
